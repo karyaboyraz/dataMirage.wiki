@@ -1,5 +1,3 @@
-# DataMirage Providers Guide
-
 This document provides detailed information about all provider classes, their methods, and usage examples in the DataMirage library.
 
 ## Table of Contents
