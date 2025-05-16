@@ -1,39 +1,5 @@
 This document provides detailed information about all provider classes, their methods, and usage examples in the DataMirage library.
 
-## Table of Contents
-
-1. [Introduction](#introduction)
-2. [Provider Classes](#provider-classes)
-   - [AbstractProvider](#abstractprovider)
-   - [AddressProvider](#addressprovider)
-   - [AnimalProvider](#animalprovider)
-   - [AppProvider](#appprovider)
-   - [ArtistProvider](#artistprovider)
-   - [BookProvider](#bookprovider)
-   - [BoolProvider](#boolprovider)
-   - [CodeProvider](#codeprovider)
-   - [ColorProvider](#colorprovider)
-   - [CommerceProvider](#commerceprovider)
-   - [CompanyProvider](#companyprovider)
-   - [CryptoProvider](#cryptoprovider)
-   - [DateProvider](#dateprovider)
-   - [FilmProvider](#filmprovider)
-   - [FinanceProvider](#financeprovider)
-   - [FoodProvider](#foodprovider)
-   - [GitProvider](#gitprovider)
-   - [HelpersProvider](#helpersprovider)
-   - [ImageProvider](#imageprovider)
-   - [InternetProvider](#internetprovider)
-   - [MusicProvider](#musicprovider)
-   - [NameProvider](#nameprovider)
-   - [NumberProvider](#numberprovider)
-   - [PhoneNumberProvider](#phonenumberprovider)
-   - [ScienceProvider](#scienceprovider)
-   - [StringProvider](#stringprovider)
-   - [SystemProvider](#systemprovider)
-   - [VehicleProvider](#vehicleprovider)
-   - [WeatherProvider](#weatherprovider)
-   - [WordProvider](#wordprovider)
 
 ## Introduction
 
